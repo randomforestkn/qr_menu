@@ -1,0 +1,211 @@
+{
+  "restaurant": {
+    "name": "The Restaurant",
+    "subtitle": "Traditional flavors, fresh ingredients, warm hospitality."
+  },
+  "categories": [
+    {
+      "name": "Appetizers",
+      "items": [
+        {
+          "name": "Tzatziki",
+          "description": "Yogurt, cucumber, garlic and extra virgin olive oil.",
+          "price": "4.50€",
+          "tags": ["vegetarian"]
+        },
+        {
+          "name": "Spicy feta dip",
+          "description": "Creamy spicy spread with feta cheese and pepper.",
+          "price": "4.80€",
+          "tags": ["spicy"]
+        },
+        {
+          "name": "Feta with honey and sesame",
+          "description": "Crispy feta in phyllo pastry with honey and sesame.",
+          "price": "6.80€",
+          "tags": ["popular", "sweet"]
+        },
+        {
+          "name": "Zucchini fritters",
+          "description": "Handmade zucchini fritters with herbs and a refreshing yogurt sauce.",
+          "price": "6.20€",
+          "tags": ["vegetarian"]
+        },
+        {
+          "name": "French fries",
+          "description": "Fresh-cut potatoes, fried until crispy.",
+          "price": "4.20€",
+          "tags": ["vegetarian"]
+        }
+      ]
+    },
+    {
+      "name": "Salads",
+      "items": [
+        {
+          "name": "Greek salad",
+          "description": "Tomato, cucumber, pepper, onion, olives, feta cheese and olive oil.",
+          "price": "7.50€",
+          "tags": ["classic", "vegetarian"]
+        },
+        {
+          "name": "Green salad",
+          "description": "Fresh greens with mustard vinaigrette and croutons.",
+          "price": "7.20€",
+          "tags": ["light"]
+        },
+        {
+          "name": "Caesar salad",
+          "description": "Lettuce, chicken, parmesan, croutons and creamy Caesar dressing.",
+          "price": "8.90€",
+          "tags": ["popular"]
+        },
+        {
+          "name": "Dakos",
+          "description": "Cretan barley rusk with tomato, mizithra cheese, olives and olive oil.",
+          "price": "7.80€",
+          "tags": ["traditional"]
+        }
+      ]
+    },
+    {
+      "name": "Main dishes",
+      "items": [
+        {
+          "name": "Beef burger patty",
+          "description": "Juicy grilled beef patty with potatoes and salad of the day.",
+          "price": "10.90€",
+          "tags": ["grilled"]
+        },
+        {
+          "name": "Grilled chicken",
+          "description": "Grilled chicken fillet with rice or potatoes and a refreshing salad.",
+          "price": "10.50€",
+          "tags": ["grilled", "light"]
+        },
+        {
+          "name": "Pork chop",
+          "description": "Large grilled pork chop with potatoes and mustard sauce.",
+          "price": "11.80€",
+          "tags": ["grilled"]
+        },
+        {
+          "name": "Smyrna meatballs",
+          "description": "Meatballs in a rich tomato sauce with rice.",
+          "price": "9.80€",
+          "tags": ["traditional"]
+        },
+        {
+          "name": "Moussaka",
+          "description": "Classic moussaka with eggplant, minced meat and fluffy bechamel.",
+          "price": "10.20€",
+          "tags": ["traditional", "popular"]
+        }
+      ]
+    },
+    {
+      "name": "Pasta",
+      "items": [
+        {
+          "name": "Spaghetti bolognese",
+          "description": "Spaghetti with minced meat sauce, tomato and herbs.",
+          "price": "8.90€",
+          "tags": ["classic"]
+        },
+        {
+          "name": "Chicken penne",
+          "description": "Penne with chicken, mushrooms and creamy white sauce.",
+          "price": "9.80€",
+          "tags": ["popular"]
+        },
+        {
+          "name": "Linguine with vegetables",
+          "description": "Linguine with fresh seasonal vegetables and olive oil.",
+          "price": "8.70€",
+          "tags": ["vegetarian", "light"]
+        }
+      ]
+    },
+    {
+      "name": "Seafood",
+      "items": [
+        {
+          "name": "Fried calamari",
+          "description": "Crispy calamari with lemon and tartar sauce.",
+          "price": "10.80€",
+          "tags": ["popular"]
+        },
+        {
+          "name": "Shrimp saganaki",
+          "description": "Shrimp with tomato sauce, feta cheese and herbs.",
+          "price": "12.90€",
+          "tags": ["traditional"]
+        },
+        {
+          "name": "Sea bream fillet",
+          "description": "Grilled sea bream fillet with vegetables and lemon olive oil sauce.",
+          "price": "13.50€",
+          "tags": ["grilled", "light"]
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        {
+          "name": "Water 1L",
+          "description": "Bottled water.",
+          "price": "1.50€",
+          "tags": []
+        },
+        {
+          "name": "Soft drink",
+          "description": "Coca-Cola, Sprite, Fanta or soda water.",
+          "price": "2.50€",
+          "tags": []
+        },
+        {
+          "name": "Beer 500ml",
+          "description": "Greek bottled beer.",
+          "price": "4.00€",
+          "tags": []
+        },
+        {
+          "name": "House wine 500ml",
+          "description": "White, rose or red wine.",
+          "price": "5.50€",
+          "tags": []
+        },
+        {
+          "name": "Ouzo 200ml",
+          "description": "Ouzo in a 200ml bottle.",
+          "price": "7.00€",
+          "tags": ["traditional"]
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Baklava",
+          "description": "Traditional baklava with walnuts, phyllo pastry and syrup.",
+          "price": "4.80€",
+          "tags": ["sweet", "traditional"]
+        },
+        {
+          "name": "Yogurt with honey",
+          "description": "Strained yogurt with honey and walnuts.",
+          "price": "4.50€",
+          "tags": ["sweet", "light"]
+        },
+        {
+          "name": "Chocolate pie",
+          "description": "Warm chocolate pie with a rich chocolate flavor.",
+          "price": "5.20€",
+          "tags": ["sweet", "popular"]
+        }
+      ]
+    }
+  ]
+}
